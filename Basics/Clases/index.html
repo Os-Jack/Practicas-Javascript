@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clases</title>
+</head>
+
+<body>
+    <script>
+        class Animal {
+            constructor(name, breed) {
+                this.name = name
+                this.breed = breed
+            }
+            static descansar() {
+                console.log('El animal esta descansando');
+            }
+        }
+
+        class Perro extends Animal {
+            ladrar() {
+                console.log('Guau!');
+            }
+        }
+
+        let Mimi = new Perro('Mimi', 'chihuahua')
+        console.log('_Una clase que tenga 2 propiedades_\n', Mimi);
+
+        console.log('_Un metodo que puedan usar_\n');
+        Mimi.ladrar()
+
+        console.log('_Usar un metodo estatico_\n');
+        Animal.descansar();
+
+        
+
+    </script>
+
+</body>
+
+</html>

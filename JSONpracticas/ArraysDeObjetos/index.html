@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const frutas = ["manzana", "pera", "plátano", "papaya"];
+            const numeros = [1, 2, 3, 4, 5];
+            const letras = ["a", "b", "c"];
+
+            const doblar = numeros.filter(n => n % 2 === 0);
+            const multiplicados = doblar.map(n => n * 10);
+            const empiezaCon = frutas.find(n => n.startsWith('p'));
+            const sumaLetras = letras.reduce((acc, cur) => acc + cur);
+
+            console.log('primero.-', doblar,);
+            console.log('segundo.-', multiplicados);
+            console.log('tercero.-', empiezaCon);
+            console.log('cuarto.-', sumaLetras);
+
+
+        })
+    </script>
+</body>
+
+</html>

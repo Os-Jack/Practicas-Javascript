@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strings</title>
+    <style>
+        body {
+            background-color: rgb(50, 50, 50);
+        }
+    </style>
+</head>
+
+<body>
+
+    <script>
+        let greeting = 'Hola mundo'
+        let abc = 'abcdefghijklmnopqrstuvwxyz'
+
+        console.log('_concadena dos strings_\nsaludo: ' + greeting, '\nabecedario: ' + abc);
+        console.log('_longitud de letras del abceduario_\n' + abc.length + ' letras');
+        console.log(`_Posicion de la primer y ultima letra_\npalabras: ${greeting}\nprimera ${greeting.indexOf('H')},\nUltima: ${greeting.indexOf('a')}`);
+        console.log(`_Mayusculas y minusculas_\ntexto original: ${greeting},\nMayusculas: ${greeting.toUpperCase()}\nMinusculas: ${greeting.toLowerCase()}`);
+        console.log(`_Remplazar espacios vacios en guiones_\nAntes: ${greeting}\nDespues: ${greeting.replace(' ', '-')}`);
+        console.log(`_Texto hecho con .slice_\n${abc.slice(7, 8)}${abc.slice(14,15,)}${abc.slice(11,12)}${abc.slice(0,1)}`);
+
+
+    </script>
+
+</body>
+
+</html>

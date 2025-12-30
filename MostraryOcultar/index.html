@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoveryOcultar</title>
+
+    <style>
+        #box {
+            width: 200px;
+            height: 100px;
+            background-color: #ddd;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <button id="toggle">Mostrar/Ocultar caja</button>
+    <div id="box">Caja</div>
+
+
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+
+            const toggle = document.getElementById('toggle');
+            const box = document.getElementById('box');
+
+            toggle.addEventListener('click', () => {
+                const isHidden = box.classList.toggle('hidden');
+                toggle.textContent = isHidden ? 'Mostrar caja':'Ocultar caja'
+                box.setAttribute('aria-hidden', String(isHidden));
+            })
+        })
+    </script>
+
+    <!-- Instrucciones: el botón alterna la visibilidad de la caja (añadir/ quitar clase .hidden o cambiar display).
+Pista: define .hidden { display: none; }.
+Comprobar: al presionar repetidamente aparece y desaparece. -->
+
+</body>
+
+</html>

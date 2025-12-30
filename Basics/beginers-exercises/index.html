@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercises</title>
+</head>
+
+<body>
+
+
+</body>
+
+<script>
+    let a = 5
+    let b = 10
+
+    let suma = a + b
+    let resta = a - b
+    let multi = a * b
+    let div = a / b
+    let modulo = a % b
+
+    console.log(
+        '_Operadores basicos_',
+        '\nsuma:', suma,
+        '\nresta:', resta,
+        '\nmultiplicacion:', multi,
+        '\ndivision:', div,
+        '\nmodulo:', modulo
+    );
+
+    let sumaAsignacion = 5
+    sumaAsignacion += 5
+
+    let restaAsignacion = 5
+    restaAsignacion -= 5
+
+    let multiAsignacion = 5
+    multiAsignacion *= 5
+
+    let divAsignacion = 5
+    divAsignacion /= 5
+
+    let moduloAsignacion = 5
+    moduloAsignacion %= 5
+
+    console.log(
+        '_Operadores de asignacion_',
+        '\nsumaAsignacion:', sumaAsignacion,
+        '\nrestaAsignacion:', restaAsignacion,
+        '\nmultiAsignacion:', multiAsignacion,
+        '\ndivAsignacion:', divAsignacion,
+        '\nmoduloAsignacion:', moduloAsignacion
+    );
+
+    console.log(
+        '_Operadores de comparacion_',
+        '\n a < b:', a < b,
+        '\n a > b:', a > b,
+        '\n a <= b:', a <= b,
+        '\n a >= b:', a >= b,
+        '\n a == b:', a == b,
+        '\n a === b:', a === b,
+        '\n a >= b:', a >= b,
+        '\n a !== b', a !== b,
+    );
+    console.log(
+        '_Operador logico_',
+        '\n and: (a <= b && a >= b) ', (a <= b && a >= b),
+        '\n or: (a <= b || a >= b) ', (a <= b || a >= b),
+        '\n Combinacion: (20 > 30 && 90 <= 80 || 20 != 10 && 100 === 100)', (20 > 30 && 90 <= 80 || 20 != 10 && 100 === 100)
+    );
+
+    let isSunny = true
+    !isSunny ? console.log('_Operador ternario_ \n Esta soleado? \nEsta soleado') : console.log('_Operador ternario_ \nEsta soleado? \nNo esta soleado')
+
+        console.log(
+            '(20 * 2 === 40 / 2 && a === 5 || isSunny === true)\n',
+            (20 * 2 === 40 / 2 && a === 5 || !isSunny === false)
+        );
+
+</script>
+
+
+</html>

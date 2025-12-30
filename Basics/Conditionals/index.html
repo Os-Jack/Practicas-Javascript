@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>conditionals</title>
+</head>
+
+<body>
+
+    <script>
+        let age = 11
+        const votar = '_Puede votar o no?_'
+        if (age >= 18) {
+            console.log(`${votar}\nSi, puede votar`);
+        } else {
+            let prueba = 18 - age
+            console.log(`${votar}\nNo, en ${prueba} años podra votar`);
+        }
+
+        let numero = -10
+        const valorDeNumero = '_El numero es positivo, negativo o cero?_'
+        if (numero === 0) {
+            console.log(`${valorDeNumero}\nEl numero es ${numero}`);
+        } else if (numero >= 0) {
+            console.log(`${valorDeNumero}\nEl numero ${numero} es positivo`);
+        } else {
+            console.log(`${valorDeNumero}\nEl numero ${numero} es negativo`);
+        }
+
+        let edad = 18
+        let valorDeEdad = edad >= 18 ? 'Es un adulto' : 'Es un menor'
+        console.log(`_Es un adulto o un menor?_\n${valorDeEdad}`);
+
+        let idioma = 3
+        let greeting
+        switch (idioma) {
+            case 0:
+                greeting = 'Español: Hola'
+                break;
+            case 1:
+                greeting = 'Ingles: hello'
+                break;
+            case 2:
+                greeting = 'Frances: Bonjour'
+                break;
+            default:
+                greeting = 'Ese no se'
+                break;
+        }
+
+        console.log(`_Saludo en diferentes idiomas_\n${greeting}`);
+
+
+
+
+    </script>
+
+</body>
+
+</html>

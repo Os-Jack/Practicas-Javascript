@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContadoConBotones</title>
+    <style>
+        body {
+            background-color: gray;
+            padding-top: 30vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        div {
+            width: 350px;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 32px;
+        }
+
+        button {
+            background-color: gray;
+            font-size: 40px;
+            width: 80px;
+            height: 80px;
+            border-radius: 100%;
+        }
+
+        .shadow {
+            color: white;
+            transform: translatey(-20px);
+            box-shadow: black 8px 8px;
+            transition: 0.5s;
+        }
+
+        .shadowHover {
+            transition: 0.5s;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <button id="minus">-</button>
+        <span id="count">0</span>
+        <button id="plus">+</button>
+    </div>
+
+    <script>
+        let numero = 0;
+        const minus = document.getElementById('minus');
+        const plus = document.getElementById('plus');
+        const count = document.getElementById('count');
+
+        minus.addEventListener('mouseover', () => {
+            minus.style.backgroundColor = 'red';
+            minus.classList.add('shadow');
+        })
+        minus.addEventListener('mouseout', () => {
+            minus.style.backgroundColor = 'gray';
+            minus.classList.remove('shadow');
+            minus.classList.add('shadowHover');
+        })
+
+        plus.addEventListener('mouseenter', () => {
+            plus.style.backgroundColor = 'green';
+            plus.classList.add('shadow');
+        })
+        plus.addEventListener('mouseleave', () => {
+            plus.style.backgroundColor = 'gray';
+            plus.classList.remove('shadow');
+            plus.classList.add('shadowHover');
+        })
+
+        function actualizar(){
+            count.textContent = numero;
+            minus.disabled = numero ==0;
+        }
+
+        plus.addEventListener('click', () => {
+            numero++;
+            actualizar();
+        })
+
+        minus.addEventListener('click', () => {
+            numero--;
+            numero = Math.max(0, numero - 1);
+            actualizar()
+        })
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+:root {
+    --bg: #0f1720;
+    --card: #0b1220;
+    --accent: #7dd3fc;
+    --muted: #94a3b8;
+    --danger: #ef4444;
+    --glass: rgba(255, 255, 255, 0.04);
+    --negro: rgb(0, 0, 0);
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Inter, system-ui, sans-serif;
+    background: var(--bg);
+    color: #e6eef8;
+}
+
+.app {
+    width: 380px;
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px var(--negro);
+}
+
+h1 {
+    margin: 0 0 12px 0;
+    font-size: 20px
+}
+
+.new {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.new input {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    background: var(--glass);
+    color: inherit;
+    outline: none;
+}
+
+.new button {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: var(--accent);
+    color: #042029;
+    font-weight: 700;
+}
+
+ul.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 320px;
+    overflow: auto;
+}
+
+li.item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    background: transparent;
+    transition: background .15s;
+}
+
+li.item:hover {
+    background: rgba(255, 255, 255, 0.02)
+}
+
+.item .text {
+    flex: 1;
+    word-break: break-word;
+}
+
+.item.completed .text {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.actions button {
+    margin-left: 6px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--muted);
+    padding: 6px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.actions .del {
+    border-color: rgba(239, 68, 68, 0.25);
+    color: var(--danger);
+}
+
+.meta {
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.small {
+    font-size: 12px;
+    color: var(--muted);
+}

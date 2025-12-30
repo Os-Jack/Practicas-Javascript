@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrearElementosDinámicamente</title>
+    <style>
+        body {
+            background-color: rgb(71, 17, 17);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-direction: column;
+            padding-top: 30vh;
+        }
+
+        h1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 300px;
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: space-between;
+        }
+
+        .container_lista {
+            width: 180px;
+            border-radius: 30%;
+            padding: 20px 20px;
+            box-shadow: black 8px 8px;
+        }
+
+        .hover {
+            background-color: rgba(0, 0, 0, 0.39);
+        }
+
+        button {
+            width: 100px;
+            height: 25px;
+            color: white;
+            background-color: rgb(109, 0, 0);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 30%;
+            box-shadow: black 8px 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Mi lista</h1>
+    <div class="container">
+        <div class="container_lista">
+            <ul id="lista"></ul>
+        </div>
+        <button id="agregar">Agregar ítem</button>
+    </div>
+
+    <script>
+        const skills = ['HTML','CSS','JS'];
+        const btn = document.getElementById('agregar');
+        const ul = document.getElementById('lista');
+
+        btn.addEventListener('click', () => {
+            skills.forEach(skill =>{
+                const li = document.createElement('li');
+                li.textContent = skills;
+                ul.appendChild(li);
+            })
+
+        })
+    </script>
+</body>
+
+</html>

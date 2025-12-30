@@ -1,0 +1,30 @@
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    gap: 8px;
+    width:  700px;
+    height: 700px;
+}
+
+.ojo{
+    background-image: url(images/ojoCerrado.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 100%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hover {
+    background-image: url(images/ojoAbierto.jpeg);
+}

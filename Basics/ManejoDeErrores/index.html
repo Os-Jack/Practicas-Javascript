@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manejo de errores</title>
+    <style>
+        body {
+            background-color: rgb(50, 50, 50);
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+        function sumInteger(a, b) {
+            if (Number.isInteger(a) && Number.isInteger(b)) {
+                throw new TypeError('Los numeros son enteros')
+            }
+            return a + b
+        }
+
+        try {
+            console.log(sumInteger('5', 5));
+        } catch (error) {
+            throw new Error(`Esta mal`);
+        }
+
+    </script>
+</body>
+
+
+</html>

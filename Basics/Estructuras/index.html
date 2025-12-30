@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estructuras</title>
+</head>
+
+<body>
+    <script>
+        let animals = ['lagartija', 'pinguino', 'murcielago', 'gato', 'pajaro']
+
+        console.log(`_Estructuras Array, Set y Map_\nArreglo: ${animals}`);
+
+        animals.unshift('araña')
+        animals.push('cheetah')
+        console.log(`_Agregar uno al inicio y uno al final_\nCon unshift para agregar al "araña" y push para agregar al "cheetah" \nArreglo:${animals}`);
+
+        animals.splice(2, 1)
+        console.log(`_Borrar la tercera posicion_\nUsando splice: ${animals}`);
+
+        let Books = new Set()
+        Books = new Set(['Batman year one, Supergirl woman of tomorrow, Flash year one, Hellboy seed of destruction, Superman for all seasons'])
+
+        Books.add('Absolute batman, Batman year one')
+        console.log(`_Set_\nSet antes: Batman year one, Supergirl woman of tomorrow, Flash year one, Hellboy seed of destruction, Superman for all seasons', 'Absolute batman, Batman year one\nAgregar con ".add" y borrar con ".delete"`);
+
+        Books.delete('Absolute batman, Batman year one')
+        console.log(`Set ahora: Batman year one, Supergirl woman of tomorrow, Flash year one, Hellboy seed of destruction, Superman for all seasons`);
+
+        let meses = new Map()
+        meses = new Map([
+            [1, 'Enero'],
+            [2, 'Febrero'],
+            [3, 'Marzo'],
+            [4, 'Abril'],
+            [5, 'Mayo'],
+            [6, 'Junio'],
+            [7, 'Julio'],
+            [8, 'Agosto'],
+            [9, 'Septiembre'],
+            [10, 'Octubre'],
+            [11, 'Noviembre'],
+            [12, 'Diciembre']
+        ])
+        console.log('_Map_');
+        console.log(meses);
+        meses.has(5) ? console.log('si esta') : console.log('no esta');
+
+    </script>
+
+</body>
+
+</html>

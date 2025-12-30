@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSONpruebas</title>
+</head>
+
+<body>
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+
+            // Ejemplo: personaje de juego (objeto JS)
+            const personaje = {
+                id: "P001",
+                nombre: "Izan",
+                clase: "Explorador",
+                nivel: 12,
+                experiencia: 3450,
+                stats: {
+                    hp: 320,
+                    mp: 80,
+                    fuerza: 18,
+                    destreza: 24,
+                    inteligencia: 12
+                },
+                inventario: [
+                    { id: "I001", nombre: "Espada corta", tipo: "arma", cantidad: 1 },
+                    { id: "I002", nombre: "Poción de cura", tipo: "consumible", cantidad: 3 },
+                    { id: "I003", nombre: "Cuerda", tipo: "herramienta", cantidad: 1 }
+                ],
+                misiones: [
+                    { id: "M001", titulo: "Encontrar la reliquia", estado: "en progreso", recompensas: { exp: 500, oro: 120 } },
+                    { id: "M002", titulo: "Ayudar al granjero", estado: "pendiente", recompensas: { exp: 150, oro: 30 } }
+                ],
+                habilidades: [
+                    { id: "H001", nombre: "Disparo rápido", nivelRequerido: 1, daño: 35 },
+                    { id: "H002", nombre: "Esquiva", nivelRequerido: 5, efecto: "aumenta destreza 5 por 5s" }
+                ],
+                ubicacion: { zona: "Bosque de Lúmina", coordenadas: { x: 124, y: 58 } },
+                activo: true
+            };
+
+            // Si necesitas guardarlo como JSON legible:
+            const textoJSON = JSON.stringify(personaje, null, 2);
+            console.log(textoJSON);
+
+            personaje.stats.destreza += 5;
+            personaje.stats.velocidad = 15;
+
+            console.log(personaje.stats);
+
+
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objetos</title>
+</head>
+
+<body>
+
+    <script>
+        let Dog = {
+            name: 'Mimi',
+            breed: 'Chihuahua',
+            age: 8,
+        }
+        console.log(`_Un objeto con 3 propiedades_\n`, Dog);
+
+        Dog.color = 'yellow'
+        console.log('_Agrega una nueva propiedad (color)_\n', Dog);
+
+        delete Dog.age
+        console.log('_Elimina una de las 3 primeras propiedades_\n', Dog);
+
+        Dog.eat = function comer() {
+            console.log(`${this.name} esta comiendo`);
+        }
+
+        console.log(`_Agrega una funcion_\nFuncion "eat" agregada:`, Dog, '\nFuncion invocada:', Dog.eat);
+
+        console.log('_Iteracion de un objeto_');
+        for (let key in Dog) {
+            console.log(`${key}": "${Dog[key]}`);
+        }
+
+        let Cats = {
+            cat1: {
+                name: 'Tripuche',
+                age: 10,
+                color: 'black'
+            },
+            cat2: {
+                name: 'Kioco',
+                age: 7,
+                color: 'brown'
+            },
+            cat3: {
+                name: 'Tj',
+                age: 5,
+                color: 'black'
+            }
+        };
+        console.log(`_Un objeto anidado_\n`, Cats);
+
+        console.log(`_Valor de los objetos anidados_\n1.-${Cats.cat1.name}\n2.-${Cats.cat2.name}\n3.-${Cats.cat3.name}`);
+
+        console.log(`_Comprobar si dos objetos son iguales_`);
+        if (Cats.cat1.name === Dog.name) {
+            console.log('Son iguales');
+        } else {
+            console.log('No son iguales');
+        }
+
+    </script>
+
+</body>
+
+</html>

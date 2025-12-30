@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos_del_Mouse</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: #033252;
+        }
+
+        .container {
+            width: 350px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+            border-radius: 20%;
+            box-shadow: black 0 8px 10px;
+        }
+
+        .caja {
+            width: 80px;
+            height: 80px;
+            background: gray;
+            border-radius: 10px;
+            box-shadow: black 0 9px 8px;
+            transition: background 0.3s;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            background: #287ab1;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .activar {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="caja"></div>
+        <div class="caja"></div>
+        <div class="caja"></div>
+    </div>
+    <div class="buttons">
+        <button id="cambiarColor">Cambiar colores</button>
+        <button id="regresarColor">Regresar colores </button>
+    </div>
+
+    <script>
+        const cajas = document.querySelectorAll('.caja');
+        const boton1 = document.getElementById('cambiarColor');
+        const boton2 = document.getElementById('regresarColor');
+
+        cajas.forEach(caja => {
+            caja.addEventListener('mouseover', () => {
+                caja.classList.add('activar');
+            });
+            caja.addEventListener('mouseout', () => {
+                caja.classList.remove('activar');
+            });
+        })
+
+        boton1.addEventListener('click', () => {
+            cajas.forEach(caja => {
+                const color = `hsl(${Math.random() * 360}, 100%, 50%)`;
+                caja.style.background = color;
+                console.log('holamundo');
+                
+            });
+        });
+
+        boton2.addEventListener('click', () => {
+            cajas.forEach(caja => {
+                caja.style.background = 'gray';
+                
+            })
+        });
+
+    </script>
+</body>
+
+</html>

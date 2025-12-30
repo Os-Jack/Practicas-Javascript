@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>classList_pruebas</title>
+    <style>
+
+        .btn {
+            display: flex;
+            justify-self: center;
+            align-items: center;
+            border-radius: 100%;
+        }
+
+        .box {
+            padding: 15vh;
+            width: 50px;
+            height: 50px;
+            background-color: red;
+        }
+
+        .size {
+            width: 100px;
+            height: 100px;
+            background-color: green;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div id="box" class="box">
+        <button id="btn" class="btn">click</button>
+    </div>
+
+    <script>
+        const btn = document.getElementById('btn');
+        const box = document.getElementById('box')
+
+        btn.addEventListener('click', () => {
+            console.log(box);
+            box.classList.toggle('size');
+        })
+
+    </script>
+</body>
+
+</html>

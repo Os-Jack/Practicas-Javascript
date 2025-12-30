@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormularioSimpleyValidacion</title>
+    <style>
+        body {
+            background-color: rgb(110, 0, 0);
+            display: flex;
+            flex-direction: column;
+            padding-top: 30vh;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form {
+            background-color: rgb(90, 0, 0);
+            width: 300px;
+            display: flex;
+            justify-content: center;
+            padding: 50px;
+            border-radius: 60%;
+            box-shadow: rgb(0, 0, 0) 50px 50px;
+        }
+
+        p {
+            color: red;
+
+        }
+    </style>
+</head>
+
+<body>
+    <form id="form">
+        <input id="email" type="email" placeholder="tu@email" required />
+        <button type="submit">Enviar</button>
+    </form>
+    <p id="error" style="color:red"></p>
+
+
+    <script>
+        const form = document.getElementById('form');
+        const error = document.getElementById('error');
+
+        form.addEventListener('submit', (e) => {
+            const email = form.email.value.trim();
+            e.preventDefault();
+            if (!email) {
+                error.textContent = 'Escribe tu email'
+            } else {
+                console.log('Enviar', email);
+            }
+        })
+    </script>
+</body>
+
+</html>

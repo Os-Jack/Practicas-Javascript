@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalStorage</title>
+</head>
+<style>
+    body{
+        background-color: green;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        padding-top:10vh ;
+    }
+
+    button {
+        width:  60px;
+        height: 60px;
+        background-color: greenyellow;
+        color: black;
+        border-radius: 100%;
+        box-shadow: 0 8px 8px;
+    }
+
+</style>
+
+<body>
+    <h1>Contador de visitas</h1>
+    <p id="text">Has abierto esta página <span id="count">0</span> veces.</p>
+    <button id="btn">reset</button>
+
+    <script>
+        window.addEventListener("DOMContentLoaded", () => {
+
+            const btnReset = document.getElementById('btn');
+            const StorageKey = 'localContador';
+            const count = document.getElementById('count');
+            const p = document.getElementById('text')
+
+            const setContador = () => {
+                contador++;
+                localStorage.setItem(StorageKey, contador);
+                count.textContent = contador;
+            };
+
+            let contador = Number(localStorage.getItem(StorageKey)) || 0;
+            count.textContent = contador;
+
+            btnReset.addEventListener('click', () => {
+                localStorage.removeItem(StorageKey);
+                count.textContent = '0' 
+            });
+
+            setContador();
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background: #0f1720;
+    color: #e6eef8;
+    font-family: Inter, system-ui, sans-serif
+}
+
+.card {
+    text-align: center;
+    background: #0b1220;
+    padding: 28px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgb(0, 0, 0);
+}
+
+#reloj {
+    font-size: 56px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+#fecha {
+    margin-top: 8px;
+    opacity: 0.8;
+    font-size: 14px;
+}
+
+button {
+    margin-top: 14px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}

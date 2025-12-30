@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bucles</title>
+</head>
+
+<body>
+
+
+    <script>
+
+        console.log(`_Numeros del 1 al 20_`);
+        for (let i = 1; i <= 20; i++) {
+            console.log(i);
+        }
+
+        console.log(`_La suma de todos los numeros del 1 al 100_`);
+        let suma = 0
+        for (let i = 0; i <= 100; i++) {
+            suma += i
+        }
+        console.log('la suma es: ', suma);
+
+        console.log(`_Todos los numeros pares entre 1 y 50_`);
+        for (let i = 2; i < 50; i += 2) {
+            console.log(i);
+        }
+
+        let nombres = ['Osvaldo', 'Felix', 'Luis']
+        console.log(`_Todos los nombres dentro de un Array_`);
+
+        for (let i = 0; i < nombres.length; i++) {
+            console.log(nombres[i]);
+        }
+
+        let text = 'Murcielago'
+        let contador = 0
+        console.log(`_El numero de vocales de la palabra "${text}"_`);
+        let i = 0;
+        while (i < text.length) {
+            let letra = text[i].toLowerCase()
+            if (letra === 'a' || letra === 'e' || letra === 'o' || letra === 'i' || letra === 'u') {
+                contador++
+            }
+            i++
+        }
+        console.log(`Total de vocales: ${contador}`);
+
+        let numeros = [5, 2, 9]
+        console.log(`_Multiplicacion de el array: [${numeros}]_`);
+        let multi = 1
+        let l = 0
+        while (l < numeros.length) {
+            multi *= numeros[l]
+            l++
+        }
+        console.log('resultado: ', multi);
+
+        console.log(`_La tabla de multiplicar del 5_`);
+        for (let i = 5; i <= 50; i += 5) {
+            console.log(i);
+        }
+
+        console.log(`_Invertir un Array_`);
+        let letras = ["a", "e", "i", "o", "u"]
+        let invertido = []
+        for (let i = letras.length - 1; i >= 0; i--) {
+            invertido.push(letras[i])
+        }
+        console.log(invertido);
+
+        console.log(`_Los primeros 10 numeros de la secuencia de Fibonacci_`);
+        let fib = [0, 1]
+        let j = 2
+        while (j <= 10) {
+            fib[j] = fib[j - 1] + fib[j - 2]
+            j++
+        }
+        console.log(fib);
+
+        let digitos = [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+        let MayorDeDiez = []
+        
+        for (let i = 0; i < digitos.length; i++) {
+            if (digitos[i] > 10) {
+                MayorDeDiez.push(digitos[i])
+            }
+        }
+        console.log(`_Nuevo array que contenga solo los numeros mayores a 10_\nArray: ${digitos}\nMayores de 10: ${MayorDeDiez}`);
+
+    </script>
+</body>
+
+</html>
